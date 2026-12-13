@@ -1,0 +1,189 @@
+ioc_id,sample_id,type,value,observation_type,first_seen_utc,context,confidence,status,notes
+NEMESIS-IOC-0001,S-33,sha256,9783cdd475c54ec21a035b5035c80329fa14be830c71c7c133de06ed98ad86d8,file_hash,UNKNOWN,Nested file: zoom.exe,high,CONFIRMED_STATIC,Nested file inside S-33 outer ZIP
+NEMESIS-IOC-0002,S-33,sha256,a976f0d51770b827dc18a34203d5553d09c95834183e8a614b648ce5f8963e01,file_hash,UNKNOWN,Nested file: config_oegzvp.tmp,high,CONFIRMED_STATIC,Nested file inside S-33 outer ZIP
+NEMESIS-IOC-0003,S-33,sha256,64e12790ce9c2034a88f5ab07bbce5ff7f44a0709e06b908a52df239b0ab8cdb,file_hash,UNKNOWN,Nested file: WINMM.dll,high,CONFIRMED_STATIC,Nested file inside S-33 outer ZIP
+NEMESIS-IOC-0004,S-01,sha256,070c1897178bd72a8d1be97936d871cfc31168560b18df73451c226fe2afe2e3,file_hash,UNKNOWN,Primary artifact for S-01 (Reverse SOCKS5 pivot / relay client),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0005,S-01,sha256,f16218b54090c6f08450329722e6d1ac3740d2b6822a272010f02ff7040dd645,file_hash,UNKNOWN,Encrypted outer ZIP for S-01,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0006,S-02,sha256,0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7,file_hash,UNKNOWN,"Primary artifact for S-02 (Weaxor ransomware, earlier build (shares imphash with S-35; plaintext note body not recovered))",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0007,S-02,sha256,2b684ad2bf75c7b71615875a543a7fb6202b2bdb53206f3b804b3baf97e5b018,file_hash,UNKNOWN,Encrypted outer ZIP for S-02,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0008,S-03,sha256,1d40ff787d0c23b70fd2f2c16c1d863b0579a549ef3a02661d1022db64a6155c,file_hash,UNKNOWN,Primary artifact for S-03 (One-click SeImpersonate privilege escalation and xmllite installer),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0009,S-03,sha256,fcbc78ad304063f60325a11599d1b8f0d692ad62fd30e12cc20e28b06b053831,file_hash,UNKNOWN,Encrypted outer ZIP for S-03,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0010,S-04,sha256,209bd3b57a87aa2adcfb17ad2d618c570b4a338c7b1b60176f1bd262425920c5,file_hash,UNKNOWN,Primary artifact for S-04 (Nx-zD web command/upload panel (client-side HTML)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0011,S-04,sha256,cac26b7ea749d60e053d239fe8f69d7b41e2d53b78192747aaedee94dff6fbd4,file_hash,UNKNOWN,Encrypted outer ZIP for S-04,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0012,S-05,sha256,23b12f9cd7a3250d26bd329e4e3691028abf51f9061d9e6e9fc2cda1c7f73432,file_hash,UNKNOWN,Primary artifact for S-05 (nemesIIS native IIS module / SEO injector / admin C2),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0013,S-05,sha256,88fbec29f29d99acb5caa9364d12956a84e24aac7fadd59f43ecbbce1ac87708,file_hash,UNKNOWN,Encrypted outer ZIP for S-05,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0014,S-06,sha256,6324a862350dda09217a62f19f42fdbcd727d7638c2ddaab42d35b79c74a2be5,file_hash,UNKNOWN,"Primary artifact for S-06 (TD gate Rust implant, 123872.xyz era)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0015,S-06,sha256,5be1bb103a9accd510759d8b8b323e8186e8f9e1fe05d895968e4d980fe9849a,file_hash,UNKNOWN,Encrypted outer ZIP for S-06,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0016,S-07,sha256,64e12790ce9c2034a88f5ab07bbce5ff7f44a0709e06b908a52df239b0ab8cdb,file_hash,UNKNOWN,Primary artifact for S-07 (Malicious WINMM.dll sideload loader (standalone)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0017,S-07,sha256,55507d5302e723dbc9d344c2d2669144bd4898b8ccb41c881cefd102f90e0ad5,file_hash,UNKNOWN,Encrypted outer ZIP for S-07,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0018,S-08,sha256,7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe,file_hash,UNKNOWN,Primary artifact for S-08 (Nim/Astra agent: Invoke-Mimikatz download + AMSI patch),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0019,S-08,sha256,7acd4856b38c575c3c579dc695222fc9fe6a91c96c249a8f898eb06edf6c3151,file_hash,UNKNOWN,Encrypted outer ZIP for S-08,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0020,S-09,sha256,848b00a1917641c94c516f7df6f76cd15430067227fdcb8dbefb75645c8f2259,file_hash,UNKNOWN,"Primary artifact for S-09 (DSH host DLL, variant A (host entry + xc exports))",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0021,S-09,sha256,3590cee251b037bd6a01984fa62d5d632c9b8d4b986c5e1b2e1e16d21b6be205,file_hash,UNKNOWN,Encrypted outer ZIP for S-09,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0022,S-10,sha256,f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41,file_hash,UNKNOWN,"Primary artifact for S-10 (TD gate Rust implant, 888317.xyz baseline)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0023,S-10,sha256,7fab31ba7ec25e956a4a15f2d8bfbedf772fbd3f2aa37d466dece8a86b9a7eaf,file_hash,UNKNOWN,Encrypted outer ZIP for S-10,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0024,S-11,sha256,88e93161d166a8ea801c68cb9e9539faf5965e76fd0520b179f3e20ce85641f6,file_hash,UNKNOWN,Primary artifact for S-11 (ClickOnce/dfsvc masquerade downloader (out-of-cluster)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0025,S-11,sha256,c91cde9aeefd72392121f1f76cc8c620527734c3636607b028ceb7181648928d,file_hash,UNKNOWN,Encrypted outer ZIP for S-11,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0026,S-12,sha256,02e9e5b9a2a42de6e187bb0729368d0fd11682ca4e56be661137acbc9d7f2fe7,file_hash,UNKNOWN,"Primary artifact for S-12 (DSH host DLL, variant A)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0027,S-12,sha256,0f69e4ab2b6501b7283bcf38bdc43565ec86f370d6b5151c5ad56043fd860c1f,file_hash,UNKNOWN,Encrypted outer ZIP for S-12,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0028,S-13,sha256,09b7d4acf3ca2a053f454da4dffbdbf8274702267618d5e5c7e47df431bd57fe,file_hash,UNKNOWN,"Primary artifact for S-13 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0029,S-13,sha256,b2211c6d4967b66a6e30060df2d30a1835f5a666706fdfb2c137663c08cf5880,file_hash,UNKNOWN,Encrypted outer ZIP for S-13,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0030,S-14,sha256,10c7282e532752ef9914d8d6d3ba4b7ad070a1a212914332c0e9c29f71df2392,file_hash,UNKNOWN,"Primary artifact for S-14 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0031,S-14,sha256,2c5842657a48ac04ac176eadd864a70e0a2a7d46ad7c9f9b6cf304181bb9cf72,file_hash,UNKNOWN,Encrypted outer ZIP for S-14,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0032,S-15,sha256,251459d5c4bfc6b27ea7c140fe0a5c89a1169043f1ff8cae59bad1ccc03916bd,file_hash,UNKNOWN,Primary artifact for S-15 (DSH dropper + PhotoFrame RCDATA (SDBK v2 overlay)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0033,S-15,sha256,e65443d6183d9ec2d00beac634a50b32eee99bacc998b8ad55cbdbea92ba9853,file_hash,UNKNOWN,Encrypted outer ZIP for S-15,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0034,S-16,sha256,28d236dab1352e46925c2f4a7fa6898ef7011f8e434807616399417be29a48c9,file_hash,UNKNOWN,Primary artifact for S-16 (DSH dropper + PhotoFrame RCDATA (SDBK v1 overlay)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0035,S-16,sha256,1b26c8386360db90b8605840b6496b759fc16af31863744a9d053cd60511f0bd,file_hash,UNKNOWN,Encrypted outer ZIP for S-16,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0036,S-17,sha256,5a4deeaaf20897c1afa4404d9790db4ca57a81580db090bb0618c3b3152034a4,file_hash,UNKNOWN,Primary artifact for S-17 (DSH dropper + PhotoFrame RCDATA (SDBK v1 overlay)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0037,S-17,sha256,a1e2100f795fa34f2eae83e15f5b7122115e7d906800a7a9c296a1f28afbcaf2,file_hash,UNKNOWN,Encrypted outer ZIP for S-17,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0038,S-18,sha256,6182af5049da253038d9fba57d4c5b9094a6d6c05726bfa34f9badc8331787ef,file_hash,UNKNOWN,"Primary artifact for S-18 (DSH DllMain-only host/plugin, 771 KB variant)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0039,S-18,sha256,6c7a26b980469d180e4f43f7868a58de31940a0168a8d344dea459411c54282a,file_hash,UNKNOWN,Encrypted outer ZIP for S-18,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0040,S-19,sha256,662d062a08f454955ae13557bd74e4dab423104757b03ba206097421e0304349,file_hash,UNKNOWN,"Primary artifact for S-19 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0041,S-19,sha256,aed167e6d9be454757708b2543c510236229900e80a2dbf3528dd9e74480404c,file_hash,UNKNOWN,Encrypted outer ZIP for S-19,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0042,S-20,sha256,7084b5fae414e06cd6f5e04d5793fd84375ae444623d5a3d83ccf2f596905200,file_hash,UNKNOWN,"Primary artifact for S-20 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0043,S-20,sha256,8106cde799faf61f9589ae96524e9aae5c2239f3fc5e2082d95ebab9d33f0d89,file_hash,UNKNOWN,Encrypted outer ZIP for S-20,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0044,S-21,sha256,75e2ed10afc31d1e88dae2d276aedbe667b41a9105611225c346c32bc453c3c5,file_hash,UNKNOWN,"Primary artifact for S-21 (DSH DllMain-only stage, 1.25 MB + large overlay)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0045,S-21,sha256,4a84a65bfe8fdfe67819ade5de0b0fef1f890fde37eeedcc5994b2d6e09a77cf,file_hash,UNKNOWN,Encrypted outer ZIP for S-21,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0046,S-22,sha256,8640260dadb3e5531dbb57033da69cf2c5af7351bfd758b34bbcdf5ffcba8fe3,file_hash,UNKNOWN,Primary artifact for S-22 (DSH dropper + PhotoFrame RCDATA (SDBK v2 overlay)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0047,S-22,sha256,460927621ae3d738f5b5d24e8ff140a34a899affcf5c76e6c22c5688e6d75cc3,file_hash,UNKNOWN,Encrypted outer ZIP for S-22,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0048,S-23,sha256,91a28e8c6ebf8ec31e49bb5ce175d81ed1e539dc37b54450f739a551c51b058b,file_hash,UNKNOWN,"Primary artifact for S-23 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0049,S-23,sha256,a94a2d296a4947a1467be78468e468621a6925f8f18a3e09bd6f86901e3965cb,file_hash,UNKNOWN,Encrypted outer ZIP for S-23,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0050,S-24,sha256,9a7a8e86d7a19914ba8d8694416e01a6a51bbdbb8eaa778897bf1a4a632f226f,file_hash,UNKNOWN,"Primary artifact for S-24 (DSH DllMain-only stage, 1.25 MB + large overlay)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0051,S-24,sha256,1afd2fe7c17e727d787a3052ac7f370a349316ee86eeb1fcc555981fbc5b3bee,file_hash,UNKNOWN,Encrypted outer ZIP for S-24,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0052,S-25,sha256,9d7e89002b02d1e235183a0c1956894301475f9094e4e9f65fb56b690d5b31b9,file_hash,UNKNOWN,"Primary artifact for S-25 (DSH host DLL, variant A (PE-fragment overlay))",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0053,S-25,sha256,37d2d1b3a123acf8e63488331f92607fcba62e60052c7d7bdaba3b3a66fb5894,file_hash,UNKNOWN,Encrypted outer ZIP for S-25,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0054,S-26,sha256,a0c7332672bf798d43c396d311b9bfc239871206ed0f42333b0abe3f91be36bf,file_hash,UNKNOWN,"Primary artifact for S-26 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0055,S-26,sha256,3985d23153418661de3417234d096587d8ac4ae982af56733cafecbb9e4d8a2f,file_hash,UNKNOWN,Encrypted outer ZIP for S-26,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0056,S-27,sha256,b54101adc58235c3b58330b9be2a54d1be3081586a3e676114142c27282be515,file_hash,UNKNOWN,Primary artifact for S-27 (DSH dropper + newer PhotoFrame RCDATA (no overlay)),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0057,S-27,sha256,9526f8b9d464330d8c6553c2b2233061879ab8b5d671e6dd5243a2f12b970e41,file_hash,UNKNOWN,Encrypted outer ZIP for S-27,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0058,S-28,sha256,bca583bd862502c4840108c6f5e545a124972ec302e9a082ed25cbaf2cb5b6eb,file_hash,UNKNOWN,"Primary artifact for S-28 (DSH host DLL, variant B)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0059,S-28,sha256,e1009cbba983a58fb654c3235b550c4ba78fdf9de832bb48c1f9da7e89190883,file_hash,UNKNOWN,Encrypted outer ZIP for S-28,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0060,S-29,sha256,ce1e0d82f14af85fa3a275a0391f77b60ec60aa22ca8cd60b9ab8bb57426ef22,file_hash,UNKNOWN,"Primary artifact for S-29 (DSH DllMain-only stage, 1.25 MB + large overlay)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0061,S-29,sha256,6f19362d5288126c72847c13762bd6b300dea7ea0be5bdfb8ff93f0259bf0c33,file_hash,UNKNOWN,Encrypted outer ZIP for S-29,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0062,S-30,sha256,241e5259ce7f12e1b92d8cd6c60496ddd027bbb089955830415a561a1bb1119f,file_hash,UNKNOWN,"Primary artifact for S-30 (TD gate Rust implant, bootpool-v7 with MEMRUN)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0063,S-30,sha256,bcdddb0b877a44fed3e7258a6ab8aeec4b93bebc0fd69e85f514e69e95bd79fc,file_hash,UNKNOWN,Encrypted outer ZIP for S-30,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0064,S-31,sha256,60db43c2b735e6c9287eb11e2c2127f9873e7868754831e86388af1d76a9ea35,file_hash,UNKNOWN,"Primary artifact for S-31 (TD gate Rust implant, bootpool-v7 without MEMRUN)",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0065,S-31,sha256,4278cdf945a52cee3e8368d195f53dc656c338e6eeda1d75f3bb1aa48e8d2b8e,file_hash,UNKNOWN,Encrypted outer ZIP for S-31,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0066,S-32,sha256,42f6ad2519861fa5a4b95ec8bebc6f37c600c6f68acccb1410e0becf990603c7,file_hash,UNKNOWN,Primary artifact for S-32 (dwrite.dll sideloader carrying hex-encoded Rust AV-killer payload),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0067,S-32,sha256,95d59a743100bb70cb388e8a7fc8bd49157073d913445a85318c089df0fa0452,file_hash,UNKNOWN,Encrypted outer ZIP for S-32,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0068,S-33,sha256,f7ad94dd80c54168eb486024dd143143543c0e930e4d6789d37b49c3d4088579,file_hash,UNKNOWN,Primary artifact for S-33 (Zoom/WINMM/config delivery bundle for Rust AV-killer lineage),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0069,S-33,sha256,1ab54344336178fbeafe1874e895414a94b043ed7d7ab3a9c98e0a0286d2689e,file_hash,UNKNOWN,Encrypted outer ZIP for S-33,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0070,S-34,sha256,27bb1f59916d8688fa901a66a7b8ab6ed721456cdece7fb2c485db06be60bbfd,file_hash,UNKNOWN,Primary artifact for S-34 (Weaxor ransomware with Tor portal and ransom note),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0071,S-34,sha256,15e8ba2d176a9c0dc1301fae9a3d6ec5d294070d8c2dbef073788f3c3775d15b,file_hash,UNKNOWN,Encrypted outer ZIP for S-34,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0072,S-35,sha256,46c447852825f49b87f2334633d5d4473248184424a1ccb85f5eee9483182689,file_hash,UNKNOWN,"Primary artifact for S-35 (Weaxor ransomware, earlier build sharing S-02 imphash (plaintext note body not recovered))",high,CONFIRMED_STATIC,
+NEMESIS-IOC-0073,S-35,sha256,14d5a1c069a08b1f7d84118d8ebc107b05448570bdc25b0d8e8774f79cdfb6ff,file_hash,UNKNOWN,Encrypted outer ZIP for S-35,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0074,S-36,sha256,70d8275a4e3f8b3d99d3b3397d108087e96ac8902cc5eb6a75c05a0ea8ccd87d,file_hash,UNKNOWN,Primary artifact for S-36 (Weaxor ransomware with Tor portal and ransom note),high,CONFIRMED_STATIC,
+NEMESIS-IOC-0075,S-36,sha256,f54ebcca00e23dd66798dcd29198f6878fa9a5bd831b05ce885101cfddfa3b2a,file_hash,UNKNOWN,Encrypted outer ZIP for S-36,high,CONFIRMED_STATIC,Outer container hash
+NEMESIS-IOC-0076,S-32,sha256,b07817461d31373220bec0465bd35b66c866237ad848152ae99b0f70dbb7fdef,file_hash,UNKNOWN,Hex-decoded Rust AV-killer payload embedded in S-32 .rdata,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0077,S-32,sha256,d9907c8724c76d83253d7d4e24fbcbc6d873d3ecd19787e6747aba3d041a4b0e,file_hash,UNKNOWN,"HWAuidoOs2Ec.sys BYOVD driver (WHQL-signed), extracted from S-32 payload",high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0078,S-32,sha256,01dd912e28f8012c4aa11a9253285c58886547de8ffe465cea9a041bbc8cecc4,file_hash,UNKNOWN,"biontdrv.sys BYOVD driver (Paragon-signed), extracted from S-32 payload",high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0079,S-05,sha256,671726c4dadf7ed4630f5b68bd3b204e77d0208dc3b4a178994fba35f4c6cc8e,file_hash,UNKNOWN,Embedded NTS.PSRunner .NET PowerShell runner in S-05 .data,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0080,S-11,sha256,078ad2c349f6a2c86a0e9298eff890b08396848b0d525d9b9e415196d4e4b453,file_hash,UNKNOWN,UPX-unpacked S-11 downloader,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0081,S-03,sha256,eae2c9fb5158fcf58135f32912c6d53cae8ddf8c7022593463630b21a9f82cfe,file_hash,UNKNOWN,potato-print.exe SeImpersonate payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0082,S-03,sha256,f8fdc09c8f71936a0787f50a78dc60c5a4f20f48143ebaff94772dd62358654f,file_hash,UNKNOWN,potato-print-x86.exe SeImpersonate payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0083,S-03,sha256,41896ee19fcf61ba0c0d0b04e27e9bd1742567139f1536b5b460058061bd70b1,file_hash,UNKNOWN,potato-efs.exe SeImpersonate payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0084,S-03,sha256,77a30e91d45c03cf6e3ce19c98e0a8ceb2eb5577975a11312a2a9a15c38596ef,file_hash,UNKNOWN,potato-efs-x86.exe SeImpersonate payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0085,S-03,sha256,0fdf7b06ac2dc8d08268a83600f0bdf605b20e173b1a35a2f98189526ef0319d,file_hash,UNKNOWN,potato-orcb.exe SeImpersonate payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0086,S-03,sha256,6437ae016f4c10949e9111609c56390d04cda6adde7080732cf252e52d17f4ca,file_hash,UNKNOWN,potato-orcb-x86.exe SeImpersonate payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0087,S-03,sha256,6ccebd79320f20f0d1841c7b2661fc55f16be8dcc85e4d9f906fd3bc71def8dd,file_hash,UNKNOWN,jp64o.exe JuicyPotato payload embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0088,S-03,sha256,725225fe02b687aa341f48fe3314f60e4e32b1e510c58b73da59a4ed54caf856,file_hash,UNKNOWN,spoolsvc.exe .NET named-pipe/LSASS helper embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0089,S-03,sha256,7bec02187477fa1531efc89b73b47fb2346930687815a507d4192efa4f002884,file_hash,UNKNOWN,svcnet.exe .NET RPC/service helper embedded in S-03,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0090,S-15,sha256,17e2311b8f60d40100fb4af4bf2593b696dbfea7239153296529c357ee11fa42,file_hash,UNKNOWN,PhotoFrame RCDATA payload shared by S-15/S-16/S-17/S-22,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0091,S-27,sha256,95e220897d59e4f5e2a2c66c5a38d5b9fff5ae3d14fd3e051f949a74193f7808,file_hash,UNKNOWN,Newer PhotoFrame RCDATA payload in S-27,high,CONFIRMED_STATIC,Derived artifact
+NEMESIS-IOC-0092,S-02,url,http://193.143.1.163/Ujdu8jjooue/biweax.php,network_url,UNKNOWN,Weaxor HTTP C2/panel endpoint (S-02/S-34/S-35/S-36),high,CANDIDATE,Literal in binary; not contacted
+NEMESIS-IOC-0093,S-02,ipv4,193.143.1.163,network_ip,UNKNOWN,Weaxor C2/panel host,high,CANDIDATE,Literal in binary; not contacted
+NEMESIS-IOC-0094,S-02,ipv4,91.215.85.158:18322,network_ip,UNKNOWN,Weaxor secondary endpoint/port,medium,CANDIDATE,Literal in binary; role unverified
+NEMESIS-IOC-0095,S-34,url,http://weaxorpemwzoxg5cdvvfd77p3qczkxqii37ww4foo2n4jcft3mytbpyd.onion/lsaHqOhaJLOyrWSPvtJajdzqrftqzOlt/{id},network_url,UNKNOWN,Weaxor Tor recovery portal template,high,CANDIDATE,Literal in ransom note; not contacted
+NEMESIS-IOC-0096,S-34,email,datahelper@cyberfear.com,email,UNKNOWN,Weaxor ransom contact address,high,CANDIDATE,Literal in ransom note
+NEMESIS-IOC-0097,S-34,url,https://www.torproject.org/download/,network_url,UNKNOWN,Tor Browser download link in ransom note,medium,CANDIDATE,"Tool download, not C2"
+NEMESIS-IOC-0098,S-03,url,http://149.104.83.63/i.ps1,network_url,UNKNOWN,Installer payload URL in potato-oneclick.ps1,high,CANDIDATE,Literal in script; not contacted
+NEMESIS-IOC-0099,S-03,ipv4,149.104.83.63,network_ip,UNKNOWN,Installer payload host,high,CANDIDATE,Literal in script; not contacted
+NEMESIS-IOC-0100,S-03,url,https://gitlabresource.com/iis.js,network_url,UNKNOWN,Installer telemetry/report endpoint,high,CANDIDATE,Literal in script; User-Agent xmllite-installer/1.0
+NEMESIS-IOC-0101,S-03,domain,gitlabresource.com,network_domain,UNKNOWN,Installer telemetry domain,high,CANDIDATE,Literal in script
+NEMESIS-IOC-0102,S-06,url,https://pub-9f713b44098e49fc88246a955a24dd58.r2.dev/bootstrap.txt,network_url,UNKNOWN,TD gate bootstrap URL,high,CANDIDATE,Literal in binary
+NEMESIS-IOC-0103,S-06,domain,123872.xyz,network_domain,UNKNOWN,TD gate C2 host,high,CANDIDATE,Literal in binary
+NEMESIS-IOC-0104,S-06,endpoint,@@TDTUNP@@50031,protocol_marker,UNKNOWN,TD gate tunnel port 50031,medium,CONFIRMED_STATIC,Config field in binary
+NEMESIS-IOC-0105,S-06,endpoint,gulf.moneroocean.stream:443,network_endpoint,UNKNOWN,TD gate config field; possible miner fallback/decoy,medium,CANDIDATE,Adjacent to TDBOOT/@TD config block; role unresolved
+NEMESIS-IOC-0106,S-10,domain,888317.xyz,network_domain,UNKNOWN,TD gate C2 host,high,CANDIDATE,Literal in binary
+NEMESIS-IOC-0107,S-10,url,https://td-pool-01.f1push-eino.workers.dev/pool,network_url,UNKNOWN,TD gate bootstrap pool URL,high,CANDIDATE,Literal in binary
+NEMESIS-IOC-0108,S-06,url,https://td-pool-01.f1push-eino.workers.dev/pool,network_url,UNKNOWN,TD gate bootstrap pool URL (S-30/S-31 and S-10),high,CANDIDATE,Literal in binary
+NEMESIS-IOC-0109,S-06,endpoint,/Q1fc8a9OCb7AsC6f/,protocol_marker,UNKNOWN,TD gate HTTP path prefix (httpsGate/wsTunnel),high,CONFIRMED_STATIC,Literal in binary
+NEMESIS-IOC-0110,S-09,url,https://dns.aizhan.com/,network_url,UNKNOWN,DSH connectivity/decoy check; not established as C2,medium,CANDIDATE,Literal in DSH; benign service
+NEMESIS-IOC-0111,S-11,url,http://i.vietnam852.com:88/sys/cba.txt,network_url,UNKNOWN,ClickOnce downloader payload URL (high-resource branch),high,CANDIDATE,Recovered from UPX-unpacked binary
+NEMESIS-IOC-0112,S-11,url,http://i.vietnam852.com:88/sys/abc.txt,network_url,UNKNOWN,ClickOnce downloader payload URL (fallback branch),high,CANDIDATE,Recovered from UPX-unpacked binary
+NEMESIS-IOC-0113,S-11,url,ftp://ftp.vietnam852.com/down.exe,network_url,UNKNOWN,ClickOnce downloader FTP fallback,high,CANDIDATE,Recovered from UPX-unpacked binary
+NEMESIS-IOC-0114,S-11,domain,i.vietnam852.com,network_domain,UNKNOWN,ClickOnce downloader HTTP host,high,CANDIDATE,Recovered from UPX-unpacked binary
+NEMESIS-IOC-0115,S-11,domain,ftp.vietnam852.com,network_domain,UNKNOWN,ClickOnce downloader FTP host,high,CANDIDATE,Recovered from UPX-unpacked binary
+NEMESIS-IOC-0116,S-08,url,https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1,network_url,UNKNOWN,Mimikatz script download URL,high,CANDIDATE,Literal in binary
+NEMESIS-IOC-0117,S-04,ipv4,102.220.160.82,network_ip,UNKNOWN,IP displayed in Nx-zD panel (victim/panel address),medium,CANDIDATE,Literal in HTML
+NEMESIS-IOC-0118,S-05,path,C:\ProgramData\xmllite\config.dat,host_path,UNKNOWN,Plain JSON module config and 64-hex secret store,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0119,S-05,path,C:\ProgramData\xmllite\clean.ini,host_path,UNKNOWN,Clean/quarantine configuration,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0120,S-05,path,C:\ProgramData\xmllite\clean.log,host_path,UNKNOWN,Clean/quarantine log,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0121,S-05,path,C:\ProgramData\xmllite\quarantine,host_path,UNKNOWN,Quarantine directory,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0122,S-05,path,C:\ProgramData\xmllite\force_https.on,host_path,UNKNOWN,Feature flag,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0123,S-05,path,C:\ProgramData\xmllite\jump_src_google_mobile.on,host_path,UNKNOWN,Feature flag,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0124,S-05,path,C:\Windows\Temp\xmllite\config.dat,host_path,UNKNOWN,Alternate config write path,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0125,S-05,path,C:\Windows\Temp\xmllite.debug,host_path,UNKNOWN,Debug artifact,medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0126,S-05,path,C:\xmtest\,host_path,UNKNOWN,Test/development path,medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0127,S-05,protocol,X-Auth-Version: 2 / X-Token / X-Timestamp / X-Nonce,protocol_marker,UNKNOWN,Authenticated admin request headers,high,CONFIRMED_STATIC,HMAC-SHA256 over v2||opcode||BE64(ts)||nonce||SHA256(body)
+NEMESIS-IOC-0128,S-03,path,C:\ProgramData\xmllite\install_status.txt,host_path,UNKNOWN,Installer status file shared with S-05 stage,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0129,S-03,path,C:\ProgramData\xmllite\remote_install.log,host_path,UNKNOWN,Installer log,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0130,S-03,path,C:\ProgramData\xmllite\job_status.txt,host_path,UNKNOWN,Detached job status file,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0131,S-03,cmdline,"appcmd set config -section:system.webServer/security/requestFiltering -+""denyUrlSequences.[sequence='..']""",command_line,UNKNOWN,IIS requestFiltering fix to permit dot-dot sequences,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0132,S-09,path,C:\dstrc.log,host_path,UNKNOWN,DSH trace/log file,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0133,S-09,path,08x.dat,host_path,UNKNOWN,DSH data file,medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0134,S-09,path,wscript-*.cmd,host_path,UNKNOWN,DSH generated script wrapper,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0135,S-09,path,ds_update.bat,host_path,UNKNOWN,DSH update script,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0136,S-09,path,ds_dl.tmp,host_path,UNKNOWN,DSH download temporary file,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0137,S-09,path,dsdrv.sys,host_path,UNKNOWN,DSH driver drop name,medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0138,S-09,filename,agent_win.dll,filename,UNKNOWN,DSH reflective plugin,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0139,S-09,filename,dllhostx.exe,filename,UNKNOWN,DSH host/plugin masquerade name,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0140,S-09,filename,PhotoFrame.scr,filename,UNKNOWN,DSH screensaver decoy/dropper,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0141,S-09,path,Local\Microsoft\Windows\Caches\.dsbak,host_path,UNKNOWN,DSH cache/persistence artifact,medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0142,S-09,mutex,Global\DSWD_,mutex,UNKNOWN,DSH single-instance marker (variant),medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0143,S-09,registry,Software\Microsoft\Windows\CurrentVersion\Run,registry_key,UNKNOWN,DSH/loader autorun key,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0144,S-09,env,DS_PROXY,environment_variable,UNKNOWN,DSH proxy override,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0145,S-09,env,DS_PROXY_MODE,environment_variable,UNKNOWN,DSH proxy mode override,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0146,S-09,env,DS_FORCE_SYSTEM,environment_variable,UNKNOWN,DSH force SYSTEM mode,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0147,S-09,env,DS_NO_AVSAFE,environment_variable,UNKNOWN,DSH disable AV-safe behavior,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0148,S-09,env,DS_REFLECT_TRACE,environment_variable,UNKNOWN,DSH reflective-loader trace,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0149,S-09,env,DS_LOG_FILE,environment_variable,UNKNOWN,DSH log override,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0150,S-09,export,_DsHostEntry@16,export,UNKNOWN,DSH host entry export,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0151,S-09,export,__ds_xc_a / __ds_xc_z,export,UNKNOWN,DSH encoder/decoder exports,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0152,S-30,path,C:\Windows\Temp\tdup_trace.log,host_path,UNKNOWN,TD gate trace log,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0153,S-30,service,WinNetCacheSvc,service,UNKNOWN,TD gate scheduled task/service name,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0154,S-30,mutex,Global\TdAgentSingleInstance,mutex,UNKNOWN,TD gate single-instance mutex,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0155,S-30,registry,HKCU\...\Run\connect,registry_key,UNKNOWN,TD gate autorun value name (connect),medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0156,S-30,artifact,.dsync_rs.cache,filename,UNKNOWN,TD gate local cache name fragment,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0157,S-30,protocol,TD_TOKEN,protocol_marker,UNKNOWN,TD gate HTTP auth header,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0158,S-32,path,C:\Windows\Temp\biont_status.log,host_path,UNKNOWN,Rust AV-killer driver status log,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0159,S-32,path,C:\Windows\Temp\hwa_status.log,host_path,UNKNOWN,Rust AV-killer HWAudio status log,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0160,S-32,path,C:\Windows\System32\drivers\HWAudioOs2Ec.sys,host_path,UNKNOWN,BYOVD driver drop path/name,high,CANDIDATE,Path constructed from driver directory + OriginalFilename; exact drop name not observed dynamically.
+NEMESIS-IOC-0161,S-32,path,C:\Windows\System32\drivers\biontdrv.sys,host_path,UNKNOWN,BYOVD driver drop path/name,high,CANDIDATE,Path constructed from driver directory + OriginalFilename; exact drop name not observed dynamically.
+NEMESIS-IOC-0162,S-32,device,\\.\HWAudioX64,device,UNKNOWN,HWAudio BYOVD device; IOCTL 0x2248dc observed,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0163,S-32,device,\\.\BootRepair,device,UNKNOWN,BioNTDrv BYOVD device; IOCTL 0x222014 observed,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0164,S-32,service,HWAudioOs2Ec,service,UNKNOWN,Driver service name,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0165,S-32,service,BioNTDrv,service,UNKNOWN,Driver service/device family name,high,CANDIDATE,Device family/original filename observed; exact service name not observed dynamically.
+NEMESIS-IOC-0166,S-32,filename,main_payload-2d5fec50a4126886.exe,filename,UNKNOWN,Self/dropped payload name in AV-killer,medium,CONFIRMED_STATIC,
+NEMESIS-IOC-0167,S-32,registry,SOFTWARE\Microsoft\Windows Defender\Real-Time Protection,registry_key,UNKNOWN,Defender tampering key,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0168,S-32,registry,SOFTWARE\Policies\Microsoft\Windows Defender,registry_key,UNKNOWN,Defender policy tampering key,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0169,S-32,cmdline,Set-MpPreference -DisableRealtimeMonitoring $true,command_line,UNKNOWN,Defender disable PowerShell,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0170,S-33,filename,config_oegzvp.tmp,filename,UNKNOWN,WINMM bundle encrypted/opaque payload file,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0171,S-07,export,timeBeginPeriod / timeEndPeriod / timeGetTime,export,UNKNOWN,WINMM sideload loader exports,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0172,S-11,path,C:\Windows\System32\fodhelper.exe,host_path,UNKNOWN,UAC bypass target,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0173,S-11,path,C:\Users\Public\MicrosoftEdgeUpdate,host_path,UNKNOWN,Masquerade install directory,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0174,S-11,filename,userinit.exe,filename,UNKNOWN,Self-copy masquerade name,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0175,S-11,filename,dfsvc.exe,filename,UNKNOWN,ClickOnce masquerade name,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0176,S-11,mutex,MicrosoftEdgeUpdate_mutex,mutex,UNKNOWN,Masquerade single-instance mutex,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0177,S-11,task,MicrosoftEdgeUpdateTaskMachineCore,scheduled_task,UNKNOWN,Masquerade scheduled task,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0178,S-01,protocol,RSOCKS e8bd7422ea8b478185657c5d219d7c93,protocol_marker,UNKNOWN,Reverse SOCKS5 handshake token,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0179,S-08,marker,ASTRA_PS_DONE,protocol_marker,UNKNOWN,Astra agent completion marker,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0180,S-08,marker,astra_task_,protocol_marker,UNKNOWN,Astra scheduled task prefix,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0181,S-08,protocol,System.Management.Automation.AmsiUtils,protocol_marker,UNKNOWN,AMSI bypass target type,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0182,S-04,marker,Nx-zD / Nxploited / CVE-2026-142748,filename,UNKNOWN,Webshell panel branding and fake CVE,high,CONFIRMED_STATIC,
+NEMESIS-IOC-0183,S-02,filename,RECOVERY INFORMATION.txt,filename,UNKNOWN,Ransom note filename dropped by Weaxor,high,CONFIRMED_STATIC,Wide string; observed in S-02/S-34/S-35/S-36
+NEMESIS-IOC-0184,S-32,ioctl,0x2248dc,ioctl,UNKNOWN,HWAudioX64 IOCTL used to terminate a PID (BYOVD),high,CONFIRMED_STATIC,Observed in FUN_0040dc70; device \\.\HWAudioX64
+NEMESIS-IOC-0185,S-32,ioctl,0x222014,ioctl,UNKNOWN,BootRepair/BioNTDrv IOCTL used to terminate a PID (BYOVD),high,CONFIRMED_STATIC,Observed in FUN_0040cf9f; device \\.\BootRepair
+NEMESIS-IOC-0186,S-06,endpoint,/Q1fc8a9OCb7AsC6f/httpsGate?op=open&token=,protocol_marker,UNKNOWN,TD gate HTTP stream-open endpoint and token parameter,high,CONFIRMED_STATIC,Literal in binary; token supplied by TD_TOKEN
+NEMESIS-IOC-0187,S-06,endpoint,/Q1fc8a9OCb7AsC6f/httpsGate?op=poll&id=,protocol_marker,UNKNOWN,TD gate HTTP polling endpoint,high,CONFIRMED_STATIC,Literal in binary
+NEMESIS-IOC-0188,S-06,endpoint,/Q1fc8a9OCb7AsC6f/wsTunnel,protocol_marker,UNKNOWN,TD gate WebSocket tunnel endpoint,high,CONFIRMED_STATIC,Literal in binary
